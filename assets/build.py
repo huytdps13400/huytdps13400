@@ -68,6 +68,7 @@ ICONS = {
 
 # Filled brand marks on a 24px grid (Simple Icons).
 BRANDS = {
+    "portfolio": "M12 1.5 22.5 12 12 22.5 1.5 12Z",
     "x": "M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z",
     "linkedin": "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 4.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z",
     "npm": "M1.763 0C.786 0 0 .786 0 1.763v20.474C0 23.214.786 24 1.763 24h20.474c.977 0 1.763-.786 1.763-1.763V1.763C24 .786 23.214 0 22.237 0zM5.13 5.323l13.837.019-.009 13.836h-3.464l.01-10.382h-3.456L12.04 19.17H5.113z",
@@ -998,8 +999,8 @@ if __name__ == "__main__":
         activity()
         sys.exit()
     porcelain_hero()
-    for args in (("btn-x.svg", "Follow on X", "x", True), ("btn-linkedin.svg", "LinkedIn", "linkedin"),
-                 ("btn-npm.svg", "npm packages", "npm")):
+    for args in (("btn-portfolio.svg", "Portfolio", "portfolio", True), ("btn-x.svg", "Follow on X", "x"),
+                 ("btn-linkedin.svg", "LinkedIn", "linkedin"), ("btn-npm.svg", "npm packages", "npm")):
         print(args[0], porcelain_button(*args))
     porcelain_header("h-expertise.svg", "01 — EXPERTISE", "Built for the hard parts of mobile.")
     header("h-open-source.svg", "02 — OPEN SOURCE", "Libraries born in production.",

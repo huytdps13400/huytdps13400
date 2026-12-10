@@ -5,8 +5,9 @@
 </a>
 
 <p align="center">
+  <a href="https://huytran.cv"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio: huytran.cv" /></a>&nbsp;
   <a href="https://x.com/TrninhHuy1"><img src="./assets/btn-x.svg" height="40" alt="Follow on X" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/%C4%91%C3%ACnh-huy-tr%E1%BA%A7n-845963216/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/huytran-mobile/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
   <a href="https://www.npmjs.com/~huymobile"><img src="./assets/btn-npm.svg" height="40" alt="npm packages" /></a>
 </p>
 
