@@ -11,6 +11,14 @@
   <a href="https://www.npmjs.com/~huymobile"><img src="./assets/btn-npm.svg" height="40" alt="npm packages" /></a>
 </p>
 
+# Trần Đình Huy (Tran Dinh Huy), React Native engineer
+
+I'm a mobile engineer in Ho Chi Minh City, Vietnam, with 5+ years of experience in **React Native**, **Expo** and **TypeScript**. I also write the native side in **Swift** and **Kotlin**, including **Nitro Modules** for the New Architecture.
+
+**Open to full-time and contract work, remote or in Ho Chi Minh City.** See my [portfolio and CV](https://huytran.cv) or message me on [LinkedIn](https://www.linkedin.com/in/huytran-mobile/).
+
+**My libraries:** [SSL pinning](https://github.com/huytdps13400/react-native-ssl-manager) · [Android SMS OTP autofill](https://github.com/huytdps13400/react-native-sms-retriever-nitro-module) · [Iconify icons](https://github.com/huytdps13400/react-native-iconify) · [self-hosted Expo OTA updates](https://github.com/huytdps13400/supabase-expo-ota-upates) · [native charts](https://github.com/huytdps13400/nitro-ui-charts)
+
 <br />
 
 <img src="./assets/h-expertise.svg" width="100%" alt="01 — Expertise. Built for the hard parts of mobile." />
@@ -30,13 +38,25 @@
 </p>
 
 
-<!-- CONTRIBUTIONS (uncomment once filled with merged upstream PRs):
-<br />
+### Merged into the libraries React Native apps depend on
 
-| Project | Contribution | PR |
+90+ pull requests merged into 42 open-source repositories in the last 12 months. A few of them:
+
+| Project | What I changed | PR |
 |---|---|---|
-| **owner/repo** | One-line impact | [#123](https://github.com/owner/repo/pull/123) |
--->
+| **expo/expo** | Fixed the package export the local prebuild template needs | [#50988](https://github.com/expo/expo/pull/50988) |
+| **react/react-native-web** | Fixed modal focus trapping for elements outside the tab order | [#2864](https://github.com/react/react-native-web/pull/2864) |
+| **react-hook-form/react-hook-form** | Fixed `useWatch` updates after an Activity subtree reconnects | [#13819](https://github.com/react-hook-form/react-hook-form/pull/13819) |
+| **ant-design/ant-design** | Isolated `Form.Item` status from custom `Select` popups | [#59463](https://github.com/ant-design/ant-design/pull/59463) |
+| **immerjs/immer** | Fixed excessive type recursion for readonly arrays | [#1311](https://github.com/immerjs/immer/pull/1311) |
+| **software-mansion/react-native-gesture-handler** | Made Android gesture roots respect pointer events | [#4565](https://github.com/software-mansion/react-native-gesture-handler/pull/4565) |
+| **TheWidlarzGroup/react-native-video** | Made the web player respect `resizeMode` | [#5046](https://github.com/TheWidlarzGroup/react-native-video/pull/5046) |
+| **margelo/nitro-sqlite** | Rolled back transactions whose commit fails | [#316](https://github.com/margelo/nitro-sqlite/pull/316) |
+| **react-native-netinfo/react-native-netinfo** | Added Gradle configuration cache support on Android | [#810](https://github.com/react-native-netinfo/react-native-netinfo/pull/810) |
+| **kirillzyusko/react-native-keyboard-controller** | Fixed iOS scroll view detection with fractional widths | [#1819](https://github.com/kirillzyusko/react-native-keyboard-controller/pull/1819) |
+
+[See all merged pull requests →](https://github.com/search?q=author%3Ahuytdps13400+is%3Apr+is%3Amerged+is%3Apublic+-user%3Ahuytdps13400&type=pullrequests)
+
 
 <br />
 
