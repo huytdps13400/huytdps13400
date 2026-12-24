@@ -2,10 +2,12 @@
 """Fetches live npm downloads, versions and GitHub stars into assets/stats.json.
 
 Runs daily in .github/workflows/activity.yml; build.py draws the numbers into
-the library cards. If a request fails, the previous value is kept.
+the library cards. Merged upstream pull requests also go into README.md, and
+huytran.cv reads them from stats.json. If a request fails, the previous value is kept.
 """
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 from datetime import date
@@ -20,6 +22,7 @@ PACKAGES = {  # key used by build.py -> (npm package, GitHub repo)
     "country": ("@huymobile/react-native-country-codes-picker", "react-native-country-codes-picker"),
 }
 OUT = Path(__file__).parent / "stats.json"
+README = Path(__file__).parent.parent / "README.md"
 
 
 def get(url, token=None):
@@ -40,6 +43,29 @@ def downloads(pkg, since):
     return total
 
 
+def upstream(token):
+    """Merged pull requests in public repositories the owner doesn't own."""
+    q = urllib.parse.quote(f"author:{OWNER} is:pr is:merged is:public -user:{OWNER}")
+    merged, repos, page = 0, set(), 1
+    while True:
+        r = get(f"https://api.github.com/search/issues?q={q}&per_page=100&page={page}", token)
+        if r["incomplete_results"]:
+            raise RuntimeError("incomplete search results")
+        merged = r["total_count"]
+        repos.update(i["repository_url"] for i in r["items"])
+        if len(r["items"]) < 100 or page == 10:  # the search API stops at 1,000 results
+            return {"merged": merged, "repos": len(repos)}
+        page += 1
+
+
+def update_readme(up):
+    line = f"{up['merged']} pull requests merged into {up['repos']} open-source repositories."
+    text = README.read_text()
+    new = re.sub(r"(<!-- upstream -->).*?(<!-- /upstream -->)", rf"\g<1>{line}\g<2>", text, flags=re.S)
+    if new != text:
+        README.write_text(new)
+
+
 def main():
     stats = json.loads(OUT.read_text()) if OUT.exists() else {}
     token = os.environ.get("GH_TOKEN")
@@ -57,6 +83,12 @@ def main():
             print(f"! github {repo}: {e}")
         stats[key] = entry
         print(key, entry)
+    try:
+        stats["upstream"] = upstream(token)
+        update_readme(stats["upstream"])
+        print("upstream", stats["upstream"])
+    except Exception as e:
+        print(f"! upstream: {e}")
     OUT.write_text(json.dumps(stats, indent=2, sort_keys=True) + "\n")
 
 

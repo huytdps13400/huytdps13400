@@ -23,5 +23,9 @@
     "downloads": 13132,
     "stars": 38,
     "version": "2.2.0"
+  },
+  "upstream": {
+    "merged": 122,
+    "repos": 44
   }
 }
