@@ -1,31 +1,31 @@
 {
   "country": {
-    "downloads": 884,
+    "downloads": 885,
     "stars": 0,
     "version": "1.0.4"
   },
   "iconify": {
-    "downloads": 29736,
+    "downloads": 29773,
     "stars": 14,
     "version": "1.1.0"
   },
   "ota": {
-    "downloads": 1014,
+    "downloads": 1021,
     "stars": 12,
     "version": "0.3.0"
   },
   "sms": {
-    "downloads": 2682,
+    "downloads": 2688,
     "stars": 62,
     "version": "1.1.0"
   },
   "ssl": {
-    "downloads": 13132,
+    "downloads": 13192,
     "stars": 38,
     "version": "2.2.0"
   },
   "upstream": {
-    "merged": 122,
-    "repos": 44
+    "merged": 123,
+    "repos": 45
   }
 }
