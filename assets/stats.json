@@ -1,11 +1,11 @@
 {
   "country": {
-    "downloads": 905,
+    "downloads": 922,
     "stars": 0,
     "version": "1.0.4"
   },
   "iconify": {
-    "downloads": 29806,
+    "downloads": 29842,
     "stars": 14,
     "version": "1.1.0"
   },
@@ -15,17 +15,17 @@
     "version": "0.3.0"
   },
   "sms": {
-    "downloads": 2705,
+    "downloads": 2739,
     "stars": 62,
     "version": "1.1.0"
   },
   "ssl": {
-    "downloads": 13368,
+    "downloads": 13431,
     "stars": 38,
     "version": "2.2.0"
   },
   "upstream": {
-    "merged": 123,
-    "repos": 45
+    "merged": 130,
+    "repos": 49
   }
 }

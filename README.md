@@ -40,7 +40,7 @@ I'm a mobile engineer in Ho Chi Minh City, Vietnam, with 5+ years of experience 
 
 ### Merged into the libraries React Native apps depend on
 
-<!-- upstream -->123 pull requests merged into 45 open-source repositories.<!-- /upstream --> A few of them:
+<!-- upstream -->130 pull requests merged into 49 open-source repositories.<!-- /upstream --> A few of them:
 
 | Project | What I changed | PR |
 |---|---|---|
