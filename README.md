@@ -19,6 +19,8 @@ I'm a mobile engineer in Ho Chi Minh City, Vietnam, with 5+ years of experience 
 
 **My libraries:** [SSL pinning](https://github.com/huytdps13400/react-native-ssl-manager) · [Android SMS OTP autofill](https://github.com/huytdps13400/react-native-sms-retriever-nitro-module) · [Iconify icons](https://github.com/huytdps13400/react-native-iconify) · [self-hosted Expo OTA updates](https://github.com/huytdps13400/supabase-expo-ota-upates) · [native charts](https://github.com/huytdps13400/nitro-ui-charts)
 
+**My apps:** [Snag](https://huytran.cv/apps/snag/), a camera color picker for iPhone · [Mở Lộc](https://huytran.cv/apps/mo-loc/), lucky money for Lunar New Year. **On the way:** [PocketSim](https://huytran.cv/apps/pocketsim/), the iOS Simulator on your iPhone · [Tracepal](https://huytran.cv/apps/tracepal/), AR drawing on real paper · [Time Hat](https://huytran.cv/apps/time-hat/), a timestamp camera for work photos · [Sticker Gacha](https://huytran.cv/apps/sticker-gacha/), a sticker toy machine
+
 <br />
 
 <img src="./assets/h-expertise.svg" width="100%" alt="01 — Expertise. Built for the hard parts of mobile." />
