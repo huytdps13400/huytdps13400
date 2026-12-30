@@ -1,26 +1,26 @@
 {
   "country": {
-    "downloads": 932,
+    "downloads": 937,
     "stars": 0,
     "version": "1.0.4"
   },
   "iconify": {
-    "downloads": 30151,
+    "downloads": 30296,
     "stars": 14,
     "version": "1.3.0"
   },
   "ota": {
-    "downloads": 1052,
+    "downloads": 1057,
     "stars": 12,
     "version": "0.3.0"
   },
   "sms": {
-    "downloads": 2990,
+    "downloads": 3041,
     "stars": 62,
     "version": "1.2.0"
   },
   "ssl": {
-    "downloads": 13797,
+    "downloads": 13904,
     "stars": 38,
     "version": "2.3.0"
   },
